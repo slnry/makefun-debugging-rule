@@ -1,3 +1,9 @@
+[![make.fun bounty](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+[![Live rank](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/slnry/makefun-debugging-rule/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+[![Live reward](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/slnry/makefun-debugging-rule/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+
+[View the bounty on make.fun](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+
 # The One-Sentence Debugging Rule
 
 A single debugging rule for the make.fun "The One-Sentence Debugging Rule" brief,
